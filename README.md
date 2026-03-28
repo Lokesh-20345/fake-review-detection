@@ -1,27 +1,50 @@
-# Fake Review Detection using Machine Learning
+# Fake Review Detection using CRNN
 
-## 📌 Problem
-Detect whether a review is fake or genuine using NLP.
+## 📌 Project Overview
+This project detects whether a product review is Fake or Genuine using a Deep Learning model (CRNN).
 
-## 🚀 Tech Stack
+## 🚀 Features
+- Detects fake vs genuine reviews
+- Uses CRNN (CNN + RNN)
+- Built with TensorFlow
+- Interactive UI using Streamlit
+
+## 🛠 Tech Stack
 - Python
-- Scikit-learn
-- TF-IDF
-- Logistic Regression
+- TensorFlow / Keras
+- NLP (NLTK)
 - Streamlit
 
-## ⚙️ Features
-- Text preprocessing
-- ML model prediction
-- Web UI using Streamlit
+## 📂 Project Structure
+fake-review-detection/
+│
+├── app.py              # Streamlit UI
+├── src/                # Model & training code
+├── model.h5            # Trained model
+├── tokenizer.pkl       # Tokenizer
+├── vectorizer.pkl      # Vectorizer
+├── requirements.txt    # Dependencies
+└── README.md
 
 ## ▶️ How to Run
-pip install -r requirements.txt  
+
+1. Clone the repo:
+git clone https://github.com/lokesh-20345/fake-review-detection.git
+
+2. Install dependencies:
+pip install -r requirements.txt
+
+3. Run the app:
 streamlit run app.py
 
-## 📊 Model
-- TF-IDF for feature extraction  
-- Logistic Regression for classification  
+## 🧪 Example
+Input: "This product is amazing!"
+Output: Genuine Review ✅
 
-## 💡 Key Learning
-Initially used Deep Learning (CRNN), but switched to Logistic Regression due to small dataset for better performance.
+## 📌 Future Improvements
+- Improve model accuracy
+- Add dataset visualization
+- Deploy online (Streamlit Cloud)
+
+## 👨‍💻 Author
+Lokesh
